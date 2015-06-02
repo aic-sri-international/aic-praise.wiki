@@ -35,7 +35,7 @@ _Note_: This connector is required to properly set up resource paths for ANTLR g
 #### Setup aic-expresso
 Before setting up your `aic-praise` workspace you should first [setup the AIC-Expresso workspace as aic-praise is dependent upon it](https://github.com/aic-sri-international/aic-expresso/wiki/Getting-Started).
 
-### Setup aic-expresso workspace
+### Setup aic-praise workspace
 _Note_: You will require a GitHub account, and a clean workspace, for these steps to work correctly.
 * Select the menu item `File->Import...`
 * In the Import `Select` dialog, select `Git->Projects from Git`:<br>

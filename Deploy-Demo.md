@@ -20,9 +20,9 @@ To update the demo the following steps need to be performed:<br>
         * `> What is your first and last name?`
             * `[Unknown]: <Your Name>`
         * `> What is the name of your organizational unit?`
-            * `[Unknown]: AIC-Expresso Open Source Project`
+            * `[Unknown]: AIC-PRAiSE Open Source Project`
         * `> What is the name of your organization?`
-            * `[Unknown]: AIC-Expresso Open Source Project`
+            * `[Unknown]: AIC-PRAiSE Open Source Project`
         * `> What is the name of your City or Locality?`
             * `[Unknown]: Menlo Park`
         * `> What is the name of your State or Province?`

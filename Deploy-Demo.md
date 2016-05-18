@@ -33,4 +33,6 @@ To update the demo the following steps need to be performed:<br>
            * `[no]: yes`
     * Sign the Jar: 
         * `jarsigner -keystore c:/temp/aicpraise.keystore aic-praise-sgsolver-demo-app.jar aicpraise`
-* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-praise/releases), `Draft a new release` and include the signed jar as a binary. Tag the release as `<yyyymmdd>_latest_sgsolver_demo_app`. Remove any old releases. 
+* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-praise/releases), `Draft a new release` and include the signed jar as a binary. Tag the release as `<yyyymmdd>_latest_sgsolver_demo_app`. 
+* Remove any old releases. 
+* Update the `aic-praise-sgsolver-demo-app.jar` on the `gh-pages` branch.

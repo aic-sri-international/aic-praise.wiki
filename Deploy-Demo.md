@@ -13,26 +13,8 @@ To update the demo the following steps need to be performed:<br>
 * Rename this file to:<br>
   `aic-praise-sgsolver-demo-app.jar`
 * Signing the jar:
-    * Create the keystore (from the command line):
-        * `keytool -genkey -keystore c:/temp/aicpraise.keystore -alias aicpraise`
-        * `> Enter keystore password: <Enter an appropriate password>`
-        * `> Re-enter new password: <Same password>`
-        * `> What is your first and last name?`
-            * `[Unknown]: <Your Name>`
-        * `> What is the name of your organizational unit?`
-            * `[Unknown]: AIC-PRAiSE Open Source Project`
-        * `> What is the name of your organization?`
-            * `[Unknown]: AIC-PRAiSE Open Source Project`
-        * `> What is the name of your City or Locality?`
-            * `[Unknown]: Menlo Park`
-        * `> What is the name of your State or Province?`
-            * `[Unknown]: California`
-        * `> What is the two-letter country code for this unit?`
-            * `[Unknown]: US`
-        * `> ...`
-           * `[no]: yes`
-    * Sign the Jar: 
-        * `jarsigner -keystore c:/temp/aicpraise.keystore aic-praise-sgsolver-demo-app.jar aicpraise`
+    * Ensure you have access to the `aic-ppaml.keystore` file and associated password before running:
+    * `jarsigner -tsa http://timestamp.geotrust.com/tsa -keystore aic-ppaml.keystore aic-praise-sgsolver-demo-app.jar ppaml`
 * On the project's [Releases Tab](https://github.com/aic-sri-international/aic-praise/releases), `Draft a new release` and include the signed jar as a binary. Tag the release as `<yyyymmdd>_latest_sgsolver_demo_app`. 
 * Remove any old releases. 
 * Update the `aic-praise-sgsolver-demo-app.jar` on the `gh-pages` branch.

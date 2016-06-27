@@ -1,5 +1,4 @@
 # Welcome to the aic-praise wiki!
-* [[Introduction|Introduction]]
 * For Developers/Contributors
     * [[Getting Started|Getting Started]]
     * [[Coding Conventions|Coding Conventions]]

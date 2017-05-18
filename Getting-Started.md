@@ -23,7 +23,7 @@ _Note_: This connector is required to properly set up resource paths for ANTLR g
 * Select the `Maven->Discovery` configuration option:<br>
   [[images/epre_1_maven_discovery.png]] <br>
 * Click the `Open Catalog` button.
-* In the `Install me2 connectors` dialog, select the `buildhelper` connector:<br>
+* In the `Install me2 connectors` dialog, select the `buildhelper` connector (if it does not show up in the list, you may already have it installed; this can be checked in Eclipse's _Help_ -> _Installation Details_):<br>
   [[images/epre_2_install_buildhelper.png]] <br>
 * Click the `Finish` button.
 * In the `Install` dialog, click the `Next` button:

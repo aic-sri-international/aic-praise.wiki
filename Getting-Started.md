@@ -29,7 +29,7 @@ _Note_: This connector is required to properly set up resource paths for ANTLR g
 * In the `Install` dialog, click the `Next` button:
   [[images/epre_3_install_dialog.png]] <br>
 * Follow the sequence of `Install Details`, click `Next` button, `Review License`, click `I accept terms of the license agreement`, and click the `Finish` button. 
-* A dialog will then pop up with a security warning stating that the sotware to be insalled is unsigned. Click the `OK` button.
+* A dialog will then pop up with a security warning stating that the software to be installed is unsigned. Click the `OK` button.
 * You will then be asked to restart Eclipse, click the `Yes` button.
 
 #### Setup aic-expresso

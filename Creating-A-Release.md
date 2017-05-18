@@ -14,6 +14,7 @@
 3. Tag the release under Git (using git tag -a "\<version number\>" -m "\<message\>" -- for example, git tag -a "1.3.1" -m "Releasing demo with improved GUI", or finding repository in Eclipse's EGit, then its Tags, and using context menu option "Create Tag" -- don't forget to push the changes)
 4. Ensure the Wiki Pages relating to usage are updated to take into account any changes to the APIs.
 5. Increment the version number and add -SNAPSHOT back (for example, to "1.3.2-SNAPSHOT") in both aic-expresso's pom.xml and the "Modules" section of the pom.xml files of the projects using aic-praise.
+6. Commit changes to GitHub.
 
 ## Useful Resources
 * [Sonatype/Nexus Open Source Repository](https://oss.sonatype.org/)

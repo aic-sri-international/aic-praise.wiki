@@ -1,5 +1,5 @@
 ## Setup Required for doing a Release
-1. Ensure you can deploy to the Maven Central repository from your workspace see: [Deploying via Nexus Guide](http://central.sonatype.org/pages/ossrh-guide.html) for details.
+1. If you have not done so already, ensure you can deploy to the Maven Central repository from your workspace. See  [Deploying via Nexus Guide](http://central.sonatype.org/pages/ossrh-guide.html) for details.
 
 ## Preparing the Release
 1. Checkout the latest version of aic-praise into a clean workspace.

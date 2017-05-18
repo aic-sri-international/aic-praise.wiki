@@ -4,19 +4,16 @@
 ## Preparing the Release
 1. Checkout the latest version of aic-praise into a clean workspace.
 2. Ensure all tests pass and there are no compiler warnings.
-3. Ensure the version number in the pom.xml file is updated appropriately.
-4. Commit and Push any changes to GitHub.
+3. Ensure the version number is updated in the appropriate places in the relevant pom.xml files (that is, the "Version" field of aic-expresso's pom.xml, and the "Modules" section of pom.xml files of all projects that use aic-praise). If the current number version ends with -SNAPSHOT, simply remove this part (for example, from "1.3.1-SNAPSHOT" to "1.3.1"), because snapshots are numbered according to the _next_ release number.
+4. Commit changes to GitHub.
 
 ## Publish the Release
 1. Run the following command from your aic-praise workspace directory:<br>
-   `mvn -P sonatype-oss-release deploy -DskipTests=true`<br>
-   _Note_: the `-DskipTests` is used to bypass running the integration/stress tests.<br>
-   _Note_: if you would also like to skip the unit tests (not recommended) add the flag `-DskipUnitTests=true`, e.g.:<br>
-   `mvn -P sonatype-oss-release deploy -DskipTests=true -DskipUnitTests=true`
-2. Close the Staged artifacts and then Release them to the Maven Central Repository, by following Releasing to Central section from [the guide for deploying via Nexus](http://central.sonatype.org/pages/ossrh-guide.html) from the [Nexus Server](https://oss.sonatype.org/).
-3. Tag the release under Git.
+   `mvn -P sonatype-oss-release deploy`
+2. Follow the instructions in the Releasing to Central section from [the guide for deploying via Nexus](http://central.sonatype.org/pages/ossrh-guide.html).
+3. Tag the release under Git (using git tag -a "\<version number\>" -m "\<message\>" -- for example, git tag -a "1.3.1" -m "Releasing demo with improved GUI", or finding repository in Eclipse's EGit, then its Tags, and using context menu option "Create Tag" -- don't forget to push the changes)
 4. Ensure the Wiki Pages relating to usage are updated to take into account any changes to the APIs.
-5. [[Deploy an updated demo application|Deploy Demo]] if necessary.
+5. Increment the version number and add -SNAPSHOT back (for example, to "1.3.2-SNAPSHOT") in both aic-expresso's pom.xml and the "Modules" section of the pom.xml files of the projects using aic-praise.
 
 ## Useful Resources
 * [Sonatype/Nexus Open Source Repository](https://oss.sonatype.org/)

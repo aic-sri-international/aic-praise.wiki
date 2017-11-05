@@ -20,3 +20,4 @@ To update the demo the following steps need to be performed:<br>
     * `jarsigner -tsa http://timestamp.geotrust.com/tsa -keystore aic-ppaml.keystore praise.jar ppaml`
     * `jarsigner -tsa http://timestamp.geotrust.com/tsa -keystore aic-ppaml.keystore praise-gui.jar ppaml`
 * Create a new release on the project's [Releases Tab](https://github.com/aic-sri-international/aic-praise/releases) including the binaries `praise.jar` and `praise-gui.jar`.
+* Update the `praise.jar` and `praise-gui.jar` files on the `gh-pages` branch.

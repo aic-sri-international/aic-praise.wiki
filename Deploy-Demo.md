@@ -19,5 +19,4 @@ To update the demo the following steps need to be performed:<br>
     * Ensure you have access to the `aic-ppaml.keystore` file and associated password before running:
     * `jarsigner -tsa http://timestamp.geotrust.com/tsa -keystore aic-ppaml.keystore praise.jar ppaml`
     * `jarsigner -tsa http://timestamp.geotrust.com/tsa -keystore aic-ppaml.keystore praise-gui.jar ppaml`
-* On the project's [Releases Tab](https://github.com/aic-sri-international/aic-praise/releases) , update the `latest_sgsolver_demo_app` release to include the most recent versions of the jars.
-* Update `praise.jar` and `praise-gui.jar` on the `gh-pages` branch.
+* Create a new release on the project's [Releases Tab](https://github.com/aic-sri-international/aic-praise/releases) including the binaries `praise.jar` and `praise-gui.jar`.

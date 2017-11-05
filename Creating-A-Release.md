@@ -10,11 +10,12 @@
 ## Publish the Release
 1. Run the following command from your aic-praise workspace directory:<br>
    `mvn -P sonatype-oss-release deploy`
-2. Follow the instructions in the Releasing to Central section from [the guide for deploying via Nexus](http://central.sonatype.org/pages/ossrh-guide.html).
+2. Follow the instructions in the "Releasing to Central" section from [the guide for deploying via Nexus](http://central.sonatype.org/pages/ossrh-guide.html).
 3. Tag the release under Git (using git tag -a "\<version number\>" -m "\<message\>" -- for example, git tag -a "1.3.1" -m "Releasing demo with improved GUI", or finding repository in Eclipse's EGit, then its Tags, and using context menu option "Create Tag" -- don't forget to push the changes)
 4. Ensure the Wiki Pages relating to usage are updated to take into account any changes to the APIs.
-5. Increment the version number and add -SNAPSHOT back (for example, to "1.3.2-SNAPSHOT") in both aic-expresso's pom.xml and the "Modules" section of the pom.xml files of the projects using aic-praise.
-6. Commit changes to GitHub.
+5. [Deploy the demo](https://github.com/aic-sri-international/aic-praise/wiki/Deploy-Demo).
+6. Increment the version number and add -SNAPSHOT back (for example, to "1.3.2-SNAPSHOT") in both aic-praise's pom.xml and the "Modules" section of the pom.xml files of the projects using aic-praise.
+7. Commit changes to GitHub.
 
 ## Useful Resources
 * [Sonatype/Nexus Open Source Repository](https://oss.sonatype.org/)

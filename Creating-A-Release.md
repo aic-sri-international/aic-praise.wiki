@@ -16,6 +16,7 @@
 5. [Deploy the demo](https://github.com/aic-sri-international/aic-praise/wiki/Deploy-Demo).
 6. Increment the version number and add -SNAPSHOT back (for example, to "1.3.2-SNAPSHOT") in both aic-praise's pom.xml and the "Modules" section of the pom.xml files of the projects using aic-praise.
 7. Commit changes to GitHub.
+8. Update the version number on "Latest Maven Information" snippet on the [main page](https://github.com/aic-sri-international/aic-praise) (`README.md` file).
 
 ## Useful Resources
 * [Sonatype/Nexus Open Source Repository](https://oss.sonatype.org/)

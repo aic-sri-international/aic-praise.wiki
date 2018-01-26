@@ -12,7 +12,7 @@ To update the demo the following steps need to be performed:<br>
 * This will create two files named (in the `<workspace>/target` directory):<br>
     * `PRAiSE-<Current Version>-jar-with-dependencies.jar`
     * `PRAiSE-GUI-<Current Version>-jar-with-dependencies.jar`
-* Rename thess files to:<br>
+* Rename these files to:<br>
     * `praise.jar`
     * `praise-gui.jar`
 * Update the `praise.jar` and `praise-gui.jar` files on the `gh-pages` branch.

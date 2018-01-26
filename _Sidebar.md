@@ -3,5 +3,5 @@
     * [[Getting Started|Getting Started]]
     * [[Coding Conventions|Coding Conventions]]
     * [[Creating a Release|Creating A Release]]
-    * [[Deploy Demo|Deploy Demo]]
+    * [[Deploy Demos|Deploy Demos]]
 * [[Acknowledgements|Acknowledgements]]

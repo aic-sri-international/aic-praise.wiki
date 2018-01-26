@@ -1,5 +1,5 @@
 ## Introduction
-Currently, there are two executable for PRAiSE: a command-line utility, and a GUI demo:<br>
+Currently, there are two executables for PRAiSE: a command-line utility, and a GUI demo:<br>
 `com.sri.ai.praise.application.praise.commandline.PRAiSE` (command-line)<br>
 `com.sri.ai.praise.application.praise.app.PRAiSE` (GUI)<br>
 that can be launched via an executable jar file.

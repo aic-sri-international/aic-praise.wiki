@@ -1,5 +1,8 @@
 ## Setup Required for doing a Release
-1. If you have not done so already, ensure you can deploy to the Maven Central repository from your workspace. See  [Deploying via Nexus Guide](http://central.sonatype.org/pages/ossrh-guide.html) for details.
+If you have not done so already, ensure you can deploy to the Maven Central repository from your workspace. See  [Deploying via Nexus Guide](http://central.sonatype.org/pages/ossrh-guide.html) for details.
+
+If you have already gone through this setup in a previous computer and want to do it in a new one,
+you need to have completed the [project setup](Getting-Started), and then [migrate your GnuPG keys](https://stackoverflow.com/questions/3174537/how-to-transfer-pgp-privatepublic-key-to-another-computer) and Maven's `settings.xml` file (typically in the `.m2` directory inside the user's home directory, but also possibly in the `conf` directory in Maven's home) to the new computer.
 
 ## Preparing the Release
 1. Checkout the latest version of aic-praise into a clean workspace.
